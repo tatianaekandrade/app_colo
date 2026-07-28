@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vercel + GitHub"
+  short_description: "Prepare apps para GitHub e Vercel"
+  default_prompt: "Use $vercel-github-deploy para preparar este projeto para publicação no Vercel via GitHub."
