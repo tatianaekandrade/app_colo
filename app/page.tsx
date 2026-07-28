@@ -208,9 +208,9 @@ export default function Home() {
           <p className="eyebrow">Acompanhamento de amamentação</p>
           <h1>Colo</h1>
         </div>
-        <div className="status-pill">
+        <div className="status-pill" title="Registros salvos neste iPhone">
           <i />
-          Salvo
+          Neste iPhone
         </div>
       </header>
 
@@ -357,7 +357,7 @@ export default function Home() {
         <span className="brand-mark small" aria-hidden="true">
           <span />
         </span>
-        Feito para os momentos que importam
+        Seus registros ficam salvos neste iPhone
       </footer>
     </main>
   );

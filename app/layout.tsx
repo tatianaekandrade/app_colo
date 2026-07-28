@@ -6,9 +6,22 @@ export const metadata: Metadata = {
   description:
     "Cronometre cada peito e mantenha um diário simples das mamadas do seu bebê.",
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: "/icon",
+    shortcut: "/icon",
+    apple: "/apple-icon",
   },
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "Colo",
+  },
+};
+
+export const viewport = {
+  themeColor: "#fbf8f3",
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
 };
 
 export default function RootLayout({
